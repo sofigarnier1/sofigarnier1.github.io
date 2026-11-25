@@ -70,5 +70,6 @@
 
 # Dejarle una pregunta a Sofía (desde el asistente)
 !api/contacto.js
+!api/mantener.js
 !asistente/rag/contacto.sql
 !asistente/evaluacion/cobertura.js

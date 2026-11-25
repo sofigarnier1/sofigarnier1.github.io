@@ -67,11 +67,11 @@ _Código: [github.com/sofigarnier1/pancho-piletas](https://github.com/sofigarnie
 - Pancho Piletas: landing, pantallas del backoffice y base de datos (tablas, consultas y migraciones) de un negocio de cloro y service de piletas, en equipo con otro desarrollador (en desarrollo)
 - Alinea Desarrollos: frontend de la web institucional, del portal del inversor y del panel de administración, con tests end-to-end, en uso, en equipo con otro desarrollador
 
-**Community Manager y Creadora de Contenido · Freelance (ago 2024 – Actualidad)**
+**Community Manager y Creadora de Contenido · Freelance (oct 2022 – Actualidad)**
 
 - Redes de locales de indumentaria, un consultorio y un negocio de piletas: contenido, campañas en Meta Ads y trato directo con cada cliente
 
-**Atención al Cliente · Local de ropa masculina (sep 2024 – abr 2026)**
+**Atención al Cliente · Local de ropa masculina (oct 2023 – abr 2026)**
 
 - Atención y asesoramiento, cobros y caja
 

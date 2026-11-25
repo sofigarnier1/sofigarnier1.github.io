@@ -11,6 +11,15 @@
     },
     "api/contacto.js": {
       "includeFiles": "asistente/**"
+    },
+    "api/mantener.js": {
+      "includeFiles": "asistente/rag.js"
     }
-  }
+  },
+  "crons": [
+    {
+      "path": "/api/mantener",
+      "schedule": "0 12 * * *"
+    }
+  ]
 }

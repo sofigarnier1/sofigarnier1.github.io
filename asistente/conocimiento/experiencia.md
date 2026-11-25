@@ -7,11 +7,11 @@
 - Pancho Piletas: ideas, diseño y desarrollo de toda la landing y de la estética del backoffice de un negocio de cloro y service de piletas, en equipo con otro desarrollador (en desarrollo)
 - Alinea Desarrollos: frontend de la web institucional, del portal del inversor y del panel de administración, con tests end-to-end, en producción, en equipo con otro desarrollador
 
-**Community Manager y Creadora de Contenido · Freelance (ago 2024 – Actualidad; hoy para un solo cliente, a la par de su trabajo como desarrolladora)**
+**Community Manager y Creadora de Contenido · Freelance (oct 2022 – Actualidad; hoy para un solo cliente, a la par de su trabajo como desarrolladora)**
 
 - Redes de locales de indumentaria, un consultorio y un negocio de piletas: contenido, campañas en Meta Ads y trato directo con cada cliente
 
-**Atención al Cliente · Local de ropa masculina (sep 2024 – abr 2026)**
+**Atención al Cliente · Local de ropa masculina (oct 2023 – abr 2026)**
 
 - Atención y asesoramiento, cobros, caja, reposición, vitrina, cambios y devoluciones
 
