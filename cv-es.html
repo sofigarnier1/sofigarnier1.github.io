@@ -89,7 +89,7 @@ a { color: inherit; text-decoration: none; }
       <ul>
         <li>Migré los datos de un Excel a una base relacional (SQLite) con reglas de negocio; usuarios con login, roles y permisos, y anulaciones con motivo obligatorio que avisan al dueño.</li>
         <li>Servidor propio en Node (API por HTTP, sesiones por cookie, permisos por rol, control de concurrencia) que comparte la lógica con la app de escritorio, y PWA para el celular.</li>
-        <li>Tests automáticos para dinero y stock (más de 30 archivos): 250 operaciones al azar por 8 semillas y 20 cobros simultáneos sin pasarse del saldo.</li>
+        <li>Tests automáticos para dinero y stock (más de 30 archivos): 250 operaciones al azar por 8 semillas y 20 cobros simultáneos sin pasarse del saldo; escenarios BDD con Cucumber sobre las reglas de cobro y anulación.</li>
         <li>Migraciones probadas sobre copias de la base antes de aplicarlas; instalador para Windows, versiones publicadas, copias de seguridad y manual de uso dentro de la app.</li>
         <li>Lo desarrollé con Claude Code: defino qué se construye, reviso y no doy nada por terminado sin tests.</li>
       </ul>
@@ -102,6 +102,15 @@ a { color: inherit; text-decoration: none; }
       <ul>
         <li><b>Agente en Python que toma pedidos</b> con tres herramientas cerradas: los precios y las cuentas los resuelve el código, no el modelo. <b>28 de 30 casos de prueba (93 %)</b>, trampas incluidas.</li>
         <li><b>Asistente con RAG</b>: embeddings (OpenAI), <b>pgvector en Supabase</b> y <b>API de Claude</b>; responde solo con mis documentos. Botón para dejarme un mensaje, con aviso por Telegram.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="head"><h3>freska-api-java<span class="main-badge">Proyecto propio</span></h3><span class="meta">Java · Spring Boot · Cucumber · JUnit 5</span></div>
+      <div class="sub">Proyecto propio · Java 25, Spring Boot, JPA, H2 · <a href="https://github.com/sofigarnier1/freska-api-java">github.com/sofigarnier1/freska-api-java</a></div>
+      <ul>
+        <li>API REST de clientes y cobros con las reglas de cobro de FRESKA, hecha para practicar el stack Java.</li>
+        <li>Pruebas de comportamiento (BDD) con <b>Cucumber</b> en español (6 escenarios) y <b>JUnit 5</b>, que corren solas en GitHub Actions.</li>
       </ul>
     </div>
 
@@ -166,11 +175,11 @@ a { color: inherit; text-decoration: none; }
   <div class="skills">
     <div class="k">Lenguajes</div><div class="v">JavaScript · TypeScript · Python · Java (POO) · SQL · HTML · CSS</div>
     <div class="k">Frontend</div><div class="v">Next.js · React · Tailwind CSS · Framer Motion · diseño responsive · PWA (2 proyectos)</div>
-    <div class="k">Backend</div><div class="v">Node.js · Express · API REST · Electron</div>
+    <div class="k">Backend</div><div class="v">Node.js · Express · API REST · Electron · Spring Boot (API REST, JPA)</div>
     <div class="k">Diseño</div><div class="v">Figma · diseño de interfaces · identidad visual</div>
     <div class="k">Datos</div><div class="v">SQLite · PostgreSQL (Supabase) · MySQL · MongoDB · diseño relacional</div>
     <div class="k">Herramientas</div><div class="v">Git · GitHub · Azure DevOps · Azure App Service · Vercel · Docker · n8n (avisos por Telegram) · VS Code</div>
-    <div class="k">Calidad</div><div class="v">Pruebas automáticas · tests end-to-end (Playwright) · instaladores y actualizaciones · npm</div>
+    <div class="k">Calidad</div><div class="v">Pruebas automáticas · tests end-to-end (Playwright) · JUnit 5 · Cucumber (BDD) · instaladores y actualizaciones · npm</div>
     <div class="k">IA</div><div class="v">Desarrollo con Claude Code y Codex, revisando y probando lo que generan</div>
     <div class="k">Aprendiendo</div><div class="v">TypeScript en Node · inglés</div>
   </div>

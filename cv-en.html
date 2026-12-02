@@ -89,7 +89,7 @@ a { color: inherit; text-decoration: none; }
       <ul>
         <li>Migrated the data from an Excel file to a relational database (SQLite) with business rules; user login, roles and permissions, and voids with a mandatory reason that notify the owner.</li>
         <li>Custom Node server (HTTP API, cookie sessions, role-based permissions, concurrency control) sharing its logic with the desktop app, and a PWA for the phone.</li>
-        <li>Automated tests for money and stock (30+ files): 250 random operations across 8 seeds and 20 simultaneous payments never exceeding the balance.</li>
+        <li>Automated tests for money and stock (30+ files): 250 random operations across 8 seeds and 20 simultaneous payments never exceeding the balance; BDD scenarios with Cucumber for the payment and cancellation rules.</li>
         <li>Migrations tested on copies of the database before being applied; Windows installer, published versions, backups and a built-in user manual.</li>
         <li>Built with Claude Code: I decide what gets built, I review it, and nothing is done without tests.</li>
       </ul>
@@ -102,6 +102,15 @@ a { color: inherit; text-decoration: none; }
       <ul>
         <li><b>Python agent that takes orders</b> with three closed tools: prices and totals are computed by code, not by the model. <b>28 of 30 test cases (93 %)</b>, traps included.</li>
         <li><b>RAG assistant</b>: embeddings (OpenAI), <b>pgvector in Supabase</b> and the <b>Claude API</b>; it answers only from my documents. Button to leave me a message, with a Telegram alert.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="head"><h3>freska-api-java<span class="main-badge">Own project</span></h3><span class="meta">Java · Spring Boot · Cucumber · JUnit 5</span></div>
+      <div class="sub">Own project · Java 25, Spring Boot, JPA, H2 · <a href="https://github.com/sofigarnier1/freska-api-java">github.com/sofigarnier1/freska-api-java</a></div>
+      <ul>
+        <li>REST API for customers and payments with FRESKA's payment rules, built to practice the Java stack.</li>
+        <li>Behavior-driven (BDD) tests with <b>Cucumber</b> in Spanish (6 scenarios) and <b>JUnit 5</b>, run automatically on GitHub Actions.</li>
       </ul>
     </div>
 
@@ -164,11 +173,11 @@ a { color: inherit; text-decoration: none; }
   <div class="skills">
     <div class="k">Languages</div><div class="v">JavaScript · TypeScript · Python · Java (OOP) · SQL · HTML · CSS</div>
     <div class="k">Frontend</div><div class="v">Next.js · React · Tailwind CSS · Framer Motion · responsive design · PWA (2 projects)</div>
-    <div class="k">Backend</div><div class="v">Node.js · Express · REST API · Electron</div>
+    <div class="k">Backend</div><div class="v">Node.js · Express · REST API · Electron · Spring Boot (REST API, JPA)</div>
     <div class="k">Design</div><div class="v">Figma · interface design · visual identity</div>
     <div class="k">Data</div><div class="v">SQLite · PostgreSQL (Supabase) · MySQL · MongoDB · relational design</div>
     <div class="k">Tools</div><div class="v">Git · GitHub · Azure DevOps · Vercel · Docker · n8n (Telegram alerts) · VS Code</div>
-    <div class="k">Quality</div><div class="v">Automated testing · end-to-end tests (Playwright) · installers and updates · npm</div>
+    <div class="k">Quality</div><div class="v">Automated testing · end-to-end tests (Playwright) · JUnit 5 · Cucumber (BDD) · installers and updates · npm</div>
     <div class="k">AI</div><div class="v">Development with Claude Code and Codex; I review and test what they generate</div>
     <div class="k">Learning</div><div class="v">TypeScript on Node · English</div>
   </div>

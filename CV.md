@@ -26,7 +26,7 @@ Sistema de gestión con aplicación de escritorio y acceso desde el celular medi
 - Migré los datos de un Excel a una base de datos relacional (SQLite) con reglas de negocio
 - Usuarios con login, roles y permisos; anular una operación exige un motivo y el sistema avisa al dueño de las anulaciones de empleados
 - Servidor propio en Node (API por HTTP, sesiones por cookie HttpOnly/Secure/SameSite, permisos por rol, control de concurrencia) que ejecuta la misma lógica que la app de escritorio; PWA que reutiliza las pantallas adaptadas al celular
-- Tests automáticos para dinero y stock (más de 30 archivos), una prueba de 250 operaciones al azar por 8 semillas que verifica que los saldos cierren y una de 20 cobros simultáneos que no se pasan del saldo
+- Tests automáticos para dinero y stock (más de 30 archivos), una prueba de 250 operaciones al azar por 8 semillas que verifica que los saldos cierren y una de 20 cobros simultáneos que no se pasan del saldo; escenarios BDD con Cucumber sobre las reglas de cobro y anulación
 - Migraciones de base de datos probadas sobre copias antes de aplicarlas; instalador para Windows, versiones publicadas, copias de seguridad y manual de uso dentro de la app
 - Lo desarrollé con Claude Code: defino qué se construye, reviso y no doy nada por terminado sin tests.
 
@@ -52,6 +52,12 @@ _Código: [github.com/sofigarnier1/pancho-piletas](https://github.com/sofigarnie
 
 - **Agente en Python que toma pedidos** con tres herramientas cerradas: los precios y las cuentas los resuelve el código, no el modelo. 28 de 30 casos de prueba (93 %), trampas incluidas.
 - **Asistente con RAG**: embeddings (OpenAI), pgvector en Supabase y API de Claude; responde solo con mis documentos. Botón para dejarme un mensaje, con aviso por Telegram. Con tope de gasto.
+
+### freska-api-java
+**Java · Spring Boot · Cucumber · JUnit 5** · _Proyecto propio_ · [github.com/sofigarnier1/freska-api-java](https://github.com/sofigarnier1/freska-api-java)
+
+- API REST de clientes y cobros (Java 25, Spring Boot, JPA, H2) con las reglas de cobro de FRESKA, hecha para practicar el stack Java.
+- Pruebas de comportamiento (BDD) con Cucumber en español (6 escenarios) y pruebas unitarias con JUnit 5, que corren solas en GitHub Actions.
 
 ### Proyectos académicos
 - **Sistema de Gestión de Almacenes (WMS)** — Java · SQL: movimientos y trazabilidad por usuario sobre base de datos relacional.
@@ -96,12 +102,12 @@ _Código: [github.com/sofigarnier1/pancho-piletas](https://github.com/sofigarnie
 
 - **Lenguajes:** JavaScript · TypeScript · Python · Java (POO) · SQL · HTML · CSS
 - **Frontend:** Next.js · React · Tailwind CSS · Framer Motion · diseño responsive · PWA (2 proyectos)
-- **Backend:** Node.js · Express · API REST · Electron
+- **Backend:** Node.js · Express · API REST · Electron · Spring Boot (API REST, JPA)
 - **Diseño:** Figma · diseño de interfaces · identidad visual
 - **Datos:** SQLite · PostgreSQL (Supabase) · MySQL · MongoDB · diseño relacional
 - **Herramientas:** Git · GitHub · Azure DevOps · Azure App Service · Vercel · Docker · n8n (avisos por Telegram) · VS Code · npm
 - **IA:** desarrollo con Claude Code y Codex, revisando y probando lo que generan
-- **Calidad y entrega:** pruebas automáticas · tests end-to-end (Playwright) · instaladores y actualizaciones
+- **Calidad y entrega:** pruebas automáticas · tests end-to-end (Playwright) · JUnit 5 · Cucumber (BDD) · instaladores y actualizaciones
 - **Aprendiendo:** TypeScript en Node · inglés
 
 **Idiomas:** Español nativo · Inglés básico (aprendiendo)
