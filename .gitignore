@@ -73,3 +73,8 @@
 !api/mantener.js
 !asistente/rag/contacto.sql
 !asistente/evaluacion/cobertura.js
+
+# Respaldo para que Supabase no pause el asistente
+!.github/
+!.github/workflows/
+!.github/workflows/supabase-despierto.yml
