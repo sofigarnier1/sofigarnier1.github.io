@@ -8,4 +8,4 @@ Para no inflar su perfil, estos son los límites reales:
 - Todavía no entrenó modelos de machine learning propios: es un mundo que le interesa y está aprendiendo. No tiene experiencia profesional en ciencia de datos o MLOps.
 - Con bases vectoriales tiene una primera experiencia: en su asistente usa pgvector en Supabase con embeddings de OpenAI. No trabajó con frameworks como LangChain ni con n8n.
 - Python: lo usó en la facultad y en proyectos propios chicos (el agente de pedidos y el generador de su CV). No tiene Python en producción para un cliente.
-- Inglés básico, estudiando.
+- Inglés B1 (intermedio), autoevaluado, sin certificado; toma clases de conversación.

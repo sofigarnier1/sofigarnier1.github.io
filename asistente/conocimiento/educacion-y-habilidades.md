@@ -21,4 +21,4 @@
 - **IA:** API de Claude (agente con herramientas y asistente con documentos propios) · desarrollo con Claude Code y Codex
 - **Aprendiendo:** TypeScript en Node · inglés
 
-**Idiomas:** Español nativo · Inglés básico (aprendiendo)
+**Idiomas:** Español nativo · Inglés B1 (intermedio), con clases de conversación dos veces por semana

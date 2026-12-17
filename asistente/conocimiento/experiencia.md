@@ -4,7 +4,7 @@
 **Desarrolladora de software freelance · Sistemas a medida para clientes (feb 2026 – Actualidad)**
 
 - FRESKA: diseño, desarrollo y mantenimiento del sistema de gestión que hoy usa un comercio
-- Pancho Piletas: ideas, diseño y desarrollo de toda la landing y de la estética del backoffice de un negocio de cloro y service de piletas, en equipo con otro desarrollador (en desarrollo)
+- Pancho Piletas: ideas, diseño y desarrollo de toda la landing y de la estética del backoffice de un negocio de cloro y service de piletas, en equipo con otro desarrollador (landing publicada, backoffice en desarrollo)
 - Alinea Desarrollos: frontend de la web institucional, del portal del inversor y del panel de administración, con tests end-to-end, en producción, en equipo con otro desarrollador
 
 **Community Manager y Creadora de Contenido · Freelance (oct 2022 – Actualidad; hoy para un solo cliente, a la par de su trabajo como desarrolladora)**

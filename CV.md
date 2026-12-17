@@ -33,11 +33,11 @@ Sistema de gestión con aplicación de escritorio y acceso desde el celular medi
 _Código: [github.com/sofigarnier1/freska-gestion](https://github.com/sofigarnier1/freska-gestion)_
 
 ### Pancho Piletas
-**Next.js · React · TypeScript · Tailwind CSS · Supabase (PostgreSQL)** · _Freelance · en desarrollo_
+**Next.js · React · TypeScript · Tailwind CSS · Supabase (PostgreSQL)** · _Freelance · landing publicada, backoffice en desarrollo_ · [panchopiletas.com.ar](https://www.panchopiletas.com.ar)
 
 - Desarrollé la landing (catálogo de cloro, calculadora por pasos, pedido por WhatsApp) y pantallas del backoffice para que el dueño cargue los services que hace y venda cloro.
 - Lo diseñé a partir de cómo trabaja el dueño, buscando que sea lo más práctico posible para el día a día.
-- Escribí tablas, consultas y migraciones en PostgreSQL (Supabase) y levanté el entorno en contenedores con Docker, en equipo con otro desarrollador. Dominio adquirido; todavía sin publicar.
+- Escribí tablas, consultas y migraciones en PostgreSQL (Supabase) y levanté el entorno en contenedores con Docker, en equipo con otro desarrollador.
 
 _Código: [github.com/sofigarnier1/pancho-piletas](https://github.com/sofigarnier1/pancho-piletas)_
 
@@ -70,7 +70,7 @@ _Código: [github.com/sofigarnier1/pancho-piletas](https://github.com/sofigarnie
 **Desarrolladora de software freelance · Sistemas a medida para clientes (feb 2026 – Actualidad)**
 
 - FRESKA: diseño, desarrollo y mantenimiento del sistema de gestión que hoy usa un comercio
-- Pancho Piletas: landing, pantallas del backoffice y base de datos (tablas, consultas y migraciones) de un negocio de cloro y service de piletas, en equipo con otro desarrollador (en desarrollo)
+- Pancho Piletas: landing, pantallas del backoffice y base de datos (tablas, consultas y migraciones) de un negocio de cloro y service de piletas, en equipo con otro desarrollador (landing publicada, backoffice en desarrollo)
 - Alinea Desarrollos: frontend de la web institucional, del portal del inversor y del panel de administración, con tests end-to-end, en uso, en equipo con otro desarrollador
 
 **Community Manager y Creadora de Contenido · Freelance (oct 2022 – Actualidad)**
@@ -110,4 +110,4 @@ _Código: [github.com/sofigarnier1/pancho-piletas](https://github.com/sofigarnie
 - **Calidad y entrega:** pruebas automáticas · tests end-to-end (Playwright) · JUnit 5 · Cucumber (BDD) · instaladores y actualizaciones
 - **Aprendiendo:** TypeScript en Node · inglés
 
-**Idiomas:** Español nativo · Inglés básico (aprendiendo)
+**Idiomas:** Español nativo · Inglés B1 (intermedio), clases de conversación
