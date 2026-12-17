@@ -22,7 +22,7 @@
   },
   {
     "pregunta": "¿Qué proyectos hizo en equipo?",
-    "respuesta": "Hizo dos proyectos en equipo, los dos de clientes y con otro desarrollador:\n\n• Alinea Desarrollos: frontend de la web, del portal del inversor y del panel de administración. Ya está en uso.\n• Pancho Piletas: el diseño y la estructura del backoffice, la landing completa y trabajo en la base de datos. Está en desarrollo.",
+    "respuesta": "Hizo dos proyectos en equipo, los dos de clientes y con otro desarrollador:\n\n• Alinea Desarrollos: frontend de la web, del portal del inversor y del panel de administración. Ya está en uso.\n• Pancho Piletas: el diseño y la estructura del backoffice, la landing completa y trabajo en la base de datos. La landing ya está publicada (panchopiletas.com.ar) y el backoffice sigue en desarrollo.",
     "fuentes": [
       "Alinea Desarrollos",
       "Pancho Piletas"
@@ -87,7 +87,7 @@
   },
   {
     "pregunta": "¿Qué hizo en Pancho Piletas?",
-    "respuesta": "Es una plataforma para un negocio de cloro y service de piletas de Zona Norte de Buenos Aires. Sofía aportó las ideas, el diseño y la estética de la landing (catálogo, pedido por WhatsApp, calculadora) y de la estructura del backoffice, armó la landing entera y trabajó en la base de datos (Supabase, PostgreSQL). Lo hizo en equipo con otro desarrollador. Está en desarrollo y todavía no se publicó.",
+    "respuesta": "Es una plataforma para un negocio de cloro y service de piletas de Zona Norte de Buenos Aires. Sofía aportó las ideas, el diseño y la estética de la landing (catálogo, pedido por WhatsApp, calculadora) y de la estructura del backoffice, armó la landing entera y trabajó en la base de datos (Supabase, PostgreSQL). Lo hizo en equipo con otro desarrollador. La landing ya está publicada en panchopiletas.com.ar; el backoffice sigue en desarrollo.",
     "fuentes": [
       "Pancho Piletas"
     ]
@@ -137,7 +137,7 @@
   },
   {
     "pregunta": "What projects did she do in a team?",
-    "respuesta": "She did two team projects, both for clients and with another developer:\n\n• Alinea Desarrollos: frontend of the website, the investor portal and the admin panel. It is already in use.\n• Pancho Piletas: the design and structure of the backoffice, the whole landing page and work on the database. It is in development.",
+    "respuesta": "She did two team projects, both for clients and with another developer:\n\n• Alinea Desarrollos: frontend of the website, the investor portal and the admin panel. It is already in use.\n• Pancho Piletas: the design and structure of the backoffice, the whole landing page and work on the database. The landing page is live (panchopiletas.com.ar) and the backoffice is still in development.",
     "fuentes": [
       "Alinea Desarrollos",
       "Pancho Piletas"
@@ -202,7 +202,7 @@
   },
   {
     "pregunta": "What did she do on Pancho Piletas?",
-    "respuesta": "It is a platform for a pool chlorine and maintenance business in northern Greater Buenos Aires. Sofía contributed the ideas, the design and the look of the landing page (catalog, WhatsApp ordering, calculator) and the structure of the backoffice, built the whole landing page and worked on the database (Supabase, PostgreSQL). She did it with another developer. It is in development and not published yet.",
+    "respuesta": "It is a platform for a pool chlorine and maintenance business in northern Greater Buenos Aires. Sofía contributed the ideas, the design and the look of the landing page (catalog, WhatsApp ordering, calculator) and the structure of the backoffice, built the whole landing page and worked on the database (Supabase, PostgreSQL). She did it with another developer. The landing page is live at panchopiletas.com.ar; the backoffice is still in development.",
     "fuentes": [
       "Pancho Piletas"
     ]
